@@ -1,0 +1,38 @@
+# ambiente virtual
+venv/
+.venv/
+env/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# variáveis de ambiente
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# sistema
+.DS_Store
+Thumbs.db
+
+# plots gerados (binários grandes, regenerados pelo run_stage2.py)
+artifacts/models/plots/
+
+# logs
+*.log
